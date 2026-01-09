@@ -18,17 +18,17 @@ function Router() {
   );
 }
 
-// NOTE: About Theme
-// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
-//   to keep consistent foreground/background color across components
-// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
+// NOTE: Brutalist Cyberpunk Theme
+// - Dark background (#0a0e27) with neon accents (cyan #00d9ff, lime #00ff00)
+// - Monospace typography (IBM Plex Mono, JetBrains Mono)
+// - Terminal-style elements and glitch effects
+// - High contrast for readability and technical authenticity
 
 function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider
-        defaultTheme="light"
-        // switchable
+        defaultTheme="dark"
       >
         <TooltipProvider>
           <Toaster />
